@@ -1,0 +1,143 @@
+.detalhe {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.detalhe-voltar {
+  display: inline-block;
+  color: #6b21a8;
+  font-weight: 600;
+  text-decoration: none;
+  margin-bottom: 12px;
+}
+
+.detalhe-voltar:hover {
+  text-decoration: underline;
+}
+
+.detalhe-titulo {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1f2937;
+  line-height: 1.3;
+  margin-bottom: 16px;
+}
+
+.detalhe-capa {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  background: #e5e7eb;
+}
+
+.detalhe-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #4b5563;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.detalhe-secao {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px 22px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+
+.detalhe-secao h3 {
+  font-size: 18px;
+  color: #1f2937;
+  margin-bottom: 10px;
+}
+
+.detalhe-descricao {
+  white-space: pre-line;
+  line-height: 1.75;
+  color: #374151;
+  font-size: 16px;
+}
+
+.detalhe-acoes {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.detalhe-acoes .link-btn,
+.detalhe-acoes .save-btn {
+  flex: 1 1 200px;
+  text-align: center;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  text-decoration: none;
+  border: none;
+}
+
+.detalhe-acoes .link-btn {
+  background: #1793DE;
+  color: #ffffff;
+}
+
+.detalhe-acoes .save-btn {
+  background: #075034;
+  color: #ffffff;
+}
+
+.detalhe-acoes p {
+  color: #6b7280;
+}
+
+.detalhe-erro {
+  text-align: center;
+  color: #dc2626;
+  font-weight: 600;
+  margin-top: 40px;
+}
+.detalhe-acoes .edit-btn,
+.detalhe-acoes .delete-btn {
+  flex: 1 1 200px;
+  text-align: center;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  text-decoration: none;
+  border: none;
+}
+
+.detalhe-acoes .edit-btn {
+  background: #1793DE;
+  color: #ffffff;
+}
+
+.detalhe-acoes .delete-btn {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+@media (max-width: 700px) {
+  .detalhe-titulo {
+    font-size: 22px;
+  }
+
+  .detalhe-capa {
+    max-height: 220px;
+  }
+
+  .detalhe-acoes .link-btn,
+  .detalhe-acoes .save-btn {
+    flex: 1 1 100%;
+  }
+}
