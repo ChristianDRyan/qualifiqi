@@ -5,7 +5,7 @@ export default defineConfig({
   plugins: [react()],
   server: {
     host: true,
-    allowedHosts: ['18f6-2804-14d-5ce3-9b64-3990-25e2-4916-43a.ngrok-free.app'],
+    allowedHosts: ['endereço_ngrok_aqui'],
     proxy: {
       '/api': {
         target: 'http://localhost:8080',
